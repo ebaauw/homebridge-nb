@@ -22,13 +22,13 @@
     "nb": "cli/nb.js"
   },
   "engines": {
-    "homebridge": "^2.4.0",
+    "homebridge": "^2.5.1",
     "node": "^26||^24||^22",
     "nuki": "2.18.0"
   },
   "dependencies": {
-    "homebridge-lib": "~9.0.0-0",
-    "hb-nb-tools": "~3.0.0-0"
+    "homebridge-lib": "~9.0.2",
+    "hb-nb-tools": "~3.0.0"
   },
   "scripts": {
     "prepare": "standard",
