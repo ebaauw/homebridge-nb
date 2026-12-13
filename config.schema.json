@@ -27,7 +27,7 @@
             "bridgeId": {
               "title": "Bridge ID",
               "description": "Nuki ID of the bridge.",
-              "type": "string",
+              "type": "integer",
               "required": true
             },
             "host": {
@@ -52,7 +52,6 @@
       "encryption": {
         "description": "Encryption for Nuki bridge token.  Default: Encrypted.",
         "type": "string",
-        "required": true,
         "oneOf": [
           {
             "title": "None",
